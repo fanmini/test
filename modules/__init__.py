@@ -28,3 +28,7 @@ from . ui_functions import *
 
 # APP FUNCTIONS
 from . app_functions import *
+
+from . service_main import *
+
+from . ui_dialog import *
