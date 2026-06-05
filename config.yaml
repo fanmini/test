@@ -1,7 +1,7 @@
 # deepseek_config.yaml
 
 # 模型选择：deepseek-chat 适合流畅的文本生成；若需要极强逻辑推理（如复杂悬疑布局）可尝试 deepseek-reasoner
-default_model: "deepseek-reasoner"
+default_model: "deepseek-v4-pro"
 
 base_url: "https://api.deepseek.com"
 timeout: 120.0  # 写长章节时建议增加超时时间
